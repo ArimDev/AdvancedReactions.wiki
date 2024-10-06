@@ -1,6 +1,8 @@
----
-
 <div align="center">
+
+[Jump to source code](https://github.com/ArimDev/AdvancedReactions) • [Jump to wiki home](https://github.com/ArimDev/AdvancedReactions/wiki)
+
+---
 
 **AdvancedReactions** is licensed under the [**CC BY-SA 4.0 license**](https://creativecommons.org/licenses/by-sa/4.0/)
 
