@@ -14,3 +14,6 @@ It's a Discord non-vanilla solution for getting roles from reactions to messages
   - `/ar remove` - remove a setup
 - `/purge` - bulk deletes up to 100 messages in a channel
 - `/info` - clear info menu about the bot
+- `/role`
+  - `/role give` - gives a role to a member with setups support
+  - `/role remove` - removes a role from a member with setups support
