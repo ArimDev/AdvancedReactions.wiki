@@ -1,4 +1,12 @@
-Welcome to the LEA-bot wiki!
+<div align="center">
+
+<img src="https://i.imgur.com/OJch6uU.png" width="100" height="100"/>
+
+_**Welcome to the LEA-bot wiki!**_
+
+---
+
+</div>
 
 Here you can find an explanation and description of some of the **AdvancedReactions bot** features.
 
